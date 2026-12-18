@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.ulpgusit.assettagging",
+        "sha256_cert_fingerprints": ["2F:7B:6F:EB:6A:53:A8:F6:9F:BD:92:3A:4B:19:43:01:D5:3D:BA:E9:5E:CF:D4:2F:EE:75:0B:34:3B:E7:44:7E"]
+      }
+    }]
